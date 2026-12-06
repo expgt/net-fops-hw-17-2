@@ -12,6 +12,8 @@
 
 3. Создан ещё один инстанс (2CPU4RAM) на основе образа `jetbrains/teamcity-agent`. К нему прописана переменная окружения `SERVER_URL: "http://<teamcity_url>:8111"`.
 
+![1_3](https://github.com/expgt/net-fops-hw-17-2/blob/main/17_2_1_3.png)
+
 4. Авторизован агент.
 
 ![1_4](https://github.com/expgt/net-fops-hw-17-2/blob/main/17_2_1_4.png)
@@ -20,7 +22,9 @@
 
 6. Создана VM (2CPU4RAM) и запущен [playbook](./infrastructure).
 
-![1_6](https://github.com/expgt/net-fops-hw-17-2/blob/main/17_2_1_6.png)
+![1_6_1](https://github.com/expgt/net-fops-hw-17-2/blob/main/17_2_1_6_1.png)
+
+![1_6_2](https://github.com/expgt/net-fops-hw-17-2/blob/main/17_2_1_6_2.png)
 
 ---
 

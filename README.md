@@ -58,6 +58,8 @@
 
 6. В pom.xml поменяны ссылки на репозиторий и nexus.
 
+![2_6](https://github.com/expgt/net-fops-hw-17-2/blob/main/17_2_2_6.png)
+
 7. Запустищена сборка по master - всё успешно и артефакт появился в nexus.
 
 ![2_7](https://github.com/expgt/net-fops-hw-17-2/blob/main/17_2_2_7.png)

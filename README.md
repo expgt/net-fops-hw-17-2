@@ -8,13 +8,15 @@
 
 2. Выполнена первоначальная настройка teamcity.
 
+![1_2](https://github.com/expgt/net-fops-hw-17-2/blob/main/17_2_1_2.png)
+
 3. Создан ещё один инстанс (2CPU4RAM) на основе образа `jetbrains/teamcity-agent`. К нему прописана переменная окружения `SERVER_URL: "http://<teamcity_url>:8111"`.
 
 4. Авторизован агент.
 
 ![1_4](https://github.com/expgt/net-fops-hw-17-2/blob/main/17_2_1_4.png)
 
-5. Сделайте fork [репозитория](https://github.com/aragastmatb/example-teamcity).
+5. Сделан fork [репозитория](https://github.com/aragastmatb/example-teamcity).
 
 6. Создана VM (2CPU4RAM) и запущен [playbook](./infrastructure).
 
